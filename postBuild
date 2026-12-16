@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 
 # Enable splitcell
 jupyter contrib nbextension install --user
